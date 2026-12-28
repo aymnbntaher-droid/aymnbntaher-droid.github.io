@@ -46,8 +46,8 @@ input:focus{outline:none;border-color:var(--ac)}
 .cover{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--ln);padding:26px 18px 22px;text-align:center;
   background:radial-gradient(120% 80% at 50% 0%,rgba(229,72,77,.22),transparent 60%),linear-gradient(180deg,#191215,#121418)}
 .fan{position:relative;height:210px;width:280px;margin:8px auto 10px}
-.fan img{position:absolute;bottom:0;left:50%;width:120px;aspect-ratio:1080/1660;object-fit:cover;border-radius:10px;box-shadow:0 18px 34px -12px #000;transform-origin:50% 120%}
-.fan img:nth-child(1){transform:translateX(-50%) rotate(-15deg)}.fan img:nth-child(2){transform:translateX(-50%) rotate(15deg)}.fan img:nth-child(3){transform:translateX(-50%) translateY(-8px);z-index:1}
+.fan > img{position:absolute;bottom:0;left:50%;width:120px;aspect-ratio:1080/1660;object-fit:cover;border-radius:10px;box-shadow:0 18px 34px -12px #000;transform-origin:50% 120%}
+.fan > img:nth-child(1){transform:translateX(-50%) rotate(-15deg)}.fan > img:nth-child(2){transform:translateX(-50%) rotate(15deg)}.fan > img:nth-child(3){transform:translateX(-50%) translateY(-8px);z-index:1}
 .cover h1{font-size:2rem;font-weight:700}.cover p{color:var(--mu);margin:6px 0 0}
 .stack{display:grid;gap:10px}
 .opt{display:flex;align-items:center;gap:12px;width:100%;padding:14px;border-radius:16px;background:var(--s1);border:1px solid var(--ln);cursor:pointer;text-align:start;transition:background .15s}
@@ -189,7 +189,7 @@ body{background:radial-gradient(ellipse at 100% 0,#48182966,transparent 440px),r
 .cover:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 0%,#10091447 38%,#0f0b17 82%)}
 .cover h1{font-weight:950;color:#ffddaa;font-size:2.4rem;text-shadow:0 3px #752337}
 .cover p{font-size:.95rem;color:#e3d7d7}
-.fan{height:172px;width:min(250px,100%);margin:10px auto 12px}.fan img{width:100px}
+.fan{height:172px;width:min(250px,100%);margin:10px auto 12px}.fan > img{width:100px}
 .stack:has([data-a=records]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .stack [data-a=pick]{grid-column:1/-1}
 .stack:has([data-a=records]) .opt:not([data-a=pick]){display:flex;flex-direction:column;align-items:center;text-align:center;padding:11px 3px;gap:6px}
@@ -248,7 +248,7 @@ span.th{display:block;overflow:hidden}
 @media(min-width:600px){.gal:has(.vintage){grid-template-columns:repeat(3,minmax(0,1fr))}}
 @container(max-width:208px){.engrave>span:last-child{display:none}.engrave{height:22%}.film{bottom:16%}.vintage .film img{top:-20%}.engrave b{font-size:12.5cqw}.suit{font-size:8cqw}.film:after{background:linear-gradient(#0e0c0b,transparent 14%,transparent 65%,#0e0c0b 91%)}}
 @container(max-width:115px){.engrave .rule,.suit:before,.suit:after{display:none}.suit{font-size:9cqw}.goldline{border-width:.65cqw}}
-</style><meta name="referrer" content="no-referrer"><style>html,body{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:100%}@supports (-webkit-touch-callout:none){input,select,textarea{font-size:16px!important}}</style>
+.fan .portrait:first-child:has(.vintage){margin-left:-31px}.fan .portrait:nth-child(2):has(.vintage){margin-left:31px}</style><meta name="referrer" content="no-referrer"><style>html,body{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:100%}@supports (-webkit-touch-callout:none){input,select,textarea{font-size:16px!important}}</style>
 <script>(function(){var p=function(e){e.preventDefault()};['gesturestart','gesturechange','gestureend'].forEach(function(n){document.addEventListener(n,p,{passive:false})});
 document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1)e.preventDefault()},{passive:false});
 document.addEventListener('dblclick',p,{passive:false});document.addEventListener('wheel',function(e){if(e.ctrlKey)e.preventDefault()},{passive:false});})();</script><style>*{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}input,textarea,[contenteditable]{-webkit-user-select:text;user-select:text}img{-webkit-user-drag:none;user-drag:none}</style>
